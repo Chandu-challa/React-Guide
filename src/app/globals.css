@@ -1,0 +1,332 @@
+@import "tailwindcss";
+
+:root {
+  --background: #090d16;
+  --foreground: #f8fafc;
+  --card-bg: rgba(15, 23, 42, 0.65);
+  --card-border: rgba(255, 255, 255, 0.08);
+  --accent-blue: #3b82f6;
+  --accent-purple: #8b5cf6;
+  --theme-transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+body.theme-indigo {
+  --background: #090d16;
+  --foreground: #f8fafc;
+  --card-bg: rgba(15, 23, 42, 0.65);
+  --card-border: rgba(255, 255, 255, 0.08);
+  --accent-blue: #3b82f6;
+  --accent-purple: #8b5cf6;
+}
+
+body.theme-charcoal {
+  --background: #09090b;
+  --foreground: #f4f4f5;
+  --card-bg: rgba(24, 24, 27, 0.75);
+  --card-border: rgba(255, 255, 255, 0.05);
+  --accent-blue: #ffffff;
+  --accent-purple: #3f3f46;
+}
+
+body.theme-cyberpunk {
+  --background: #020617;
+  --foreground: #ecfdf5;
+  --card-bg: rgba(15, 23, 42, 0.75);
+  --card-border: rgba(16, 185, 129, 0.15);
+  --accent-blue: #10b981;
+  --accent-purple: #06b6d4;
+}
+
+body {
+  transition: var(--theme-transition);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom Scrollbar Styles */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.5);
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.3);
+  border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.5);
+}
+
+/* Glassmorphism effects */
+.glass {
+  background: var(--card-bg);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid var(--card-border);
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.glass-light {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+/* Accordion slide animation */
+.accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.accordion-content.open {
+  max-height: 1000px;
+}
+
+/* Pulse animation for active card */
+.active-border-glow {
+  box-shadow: 0 0 15px rgba(59, 130, 246, 0.15);
+}
+
+/* Countdown bar animation for Quiz Mode */
+@keyframes progressShrink {
+  from { width: 100%; }
+  to { width: 0%; }
+}
+
+.countdown-bar {
+  animation: progressShrink 4s linear forwards;
+}
+
+/* Float Animation */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-5px); }
+  100% { transform: translateY(0px); }
+}
+
+.floating-icon {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* PRINT MEDIA STYLES FOR PDF DOWNLOAD */
+@media print {
+  /* Flatten all parent wrappers to allow multi-page flow and page-breaking */
+  body, html, #__next, [data-nextjs-scroll-container], main, div, section, article {
+    background: #ffffff !important;
+    color: #0f172a !important;
+    overflow: visible !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    width: auto !important;
+    display: block !important;
+    position: static !important;
+    float: none !important;
+    box-shadow: none !important;
+    filter: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+  }
+
+  aside, header, footer, button, select, input, .no-print, [role="dialog"], .glass, nav {
+    display: none !important;
+    visibility: hidden !important;
+  }
+
+  /* Make print area visible */
+  #print-area {
+    display: block !important;
+    visibility: visible !important;
+    position: static !important;
+    width: 100% !important;
+    background: #ffffff !important;
+    color: #0f172a !important;
+    padding: 0px !important;
+    margin: 0px !important;
+  }
+
+  /* Question formatting in print */
+  .print-card {
+    page-break-inside: avoid !important;
+    break-inside: avoid !important;
+    border-bottom: 2px solid #e2e8f0 !important;
+    padding: 24px 0 !important;
+    margin-bottom: 24px !important;
+    display: block !important;
+    width: 100% !important;
+  }
+
+  .print-title {
+    font-size: 18px !important;
+    font-weight: 800 !important;
+    color: #0f172a !important;
+    margin-bottom: 12px !important;
+    line-height: 1.4 !important;
+  }
+
+  .print-meta {
+    font-size: 10px !important;
+    font-weight: 600 !important;
+    color: #64748b !important;
+    text-transform: uppercase !important;
+    margin-bottom: 10px !important;
+  }
+
+  .print-section-title {
+    font-size: 11px !important;
+    font-weight: 800 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.05em !important;
+    color: #475569 !important;
+    margin-top: 16px !important;
+    margin-bottom: 6px !important;
+  }
+
+  .print-text {
+    font-size: 12.5px !important;
+    color: #334155 !important;
+    line-height: 1.6 !important;
+    margin-bottom: 12px !important;
+  }
+
+  .print-code {
+    font-family: monospace !important;
+    font-size: 10.5px !important;
+    background: #f8fafc !important;
+    color: #0f172a !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 8px !important;
+    padding: 12px !important;
+    white-space: pre-wrap !important;
+    word-break: break-all !important;
+    margin: 12px 0 !important;
+    display: block !important;
+  }
+}
+
+/* Fade in animations for dynamic content */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.2s ease-out forwards;
+}
+
+/* Simulation Terminal logs typing pulse */
+.cursor-blink::after {
+  content: '|';
+  animation: blink 1s step-end infinite;
+}
+
+@keyframes blink {
+  from, to { color: transparent }
+  50% { color: #10b981 }
+}
+
+/* Custom styles for system design diagram scroller */
+pre::-webkit-scrollbar {
+  height: 6px;
+}
+
+pre::-webkit-scrollbar-thumb {
+  background: rgba(16, 185, 129, 0.2);
+}
+
+pre::-webkit-scrollbar-thumb:hover {
+  background: rgba(16, 185, 129, 0.4);
+}
+
+/* Theme Charcoal mappings */
+body.theme-charcoal {
+  --background: #09090b;
+  --foreground: #f4f4f5;
+  --card-bg: rgba(24, 24, 27, 0.75);
+  --card-border: rgba(255, 255, 255, 0.05);
+  --accent-blue: #ffffff;
+  --accent-purple: #3f3f46;
+}
+
+body.theme-charcoal .bg-blue-600,
+body.theme-charcoal .hover\:bg-blue-700:hover,
+body.theme-charcoal .hover\:from-blue-750:hover {
+  background-color: #e4e4e7 !important;
+  background-image: none !important;
+  color: #09090b !important;
+}
+body.theme-charcoal .border-blue-500 {
+  border-color: #3f3f46 !important;
+}
+body.theme-charcoal .text-blue-400,
+body.theme-charcoal .text-blue-500 {
+  color: #e4e4e7 !important;
+}
+body.theme-charcoal .bg-blue-600\/10 {
+  background-color: rgba(255, 255, 255, 0.06) !important;
+}
+body.theme-charcoal .bg-blue-600\/20,
+body.theme-charcoal .hover\:bg-blue-600\/20:hover {
+  background-color: rgba(255, 255, 255, 0.12) !important;
+}
+body.theme-charcoal .bg-gradient-to-r.from-blue-600 {
+  background-image: linear-gradient(to right, #ffffff, #27272a) !important;
+}
+body.theme-charcoal .shadow-blue-500\/20,
+body.theme-charcoal .shadow-blue-500\/25,
+body.theme-charcoal .shadow-blue-500\/15 {
+  box-shadow: 0 10px 15px -3px rgba(255, 255, 255, 0.02) !important;
+}
+
+/* Theme Cyberpunk mappings */
+body.theme-cyberpunk {
+  --background: #020617;
+  --foreground: #ecfdf5;
+  --card-bg: rgba(15, 23, 42, 0.75);
+  --card-border: rgba(16, 185, 129, 0.15);
+  --accent-blue: #10b981;
+  --accent-purple: #06b6d4;
+}
+
+body.theme-cyberpunk .bg-blue-600,
+body.theme-cyberpunk .hover\:bg-blue-700:hover,
+body.theme-cyberpunk .hover\:from-blue-750:hover {
+  background-color: #10b981 !important;
+  background-image: none !important;
+  color: #020617 !important;
+}
+body.theme-cyberpunk .border-blue-500 {
+  border-color: #047857 !important;
+}
+body.theme-cyberpunk .text-blue-400,
+body.theme-cyberpunk .text-blue-500 {
+  color: #34d399 !important;
+}
+body.theme-cyberpunk .bg-blue-600\/10 {
+  background-color: rgba(16, 185, 129, 0.1) !important;
+}
+body.theme-cyberpunk .bg-blue-600\/20,
+body.theme-cyberpunk .hover\:bg-blue-600\/20:hover {
+  background-color: rgba(16, 185, 129, 0.2) !important;
+}
+body.theme-cyberpunk .bg-gradient-to-r.from-blue-600 {
+  background-image: linear-gradient(to right, #10b981, #06b6d4) !important;
+}
+body.theme-cyberpunk .shadow-blue-500\/20,
+body.theme-cyberpunk .shadow-blue-500\/25,
+body.theme-cyberpunk .shadow-blue-500\/15 {
+  box-shadow: 0 10px 15px -3px rgba(16, 185, 129, 0.12) !important;
+}
