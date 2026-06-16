@@ -1,0 +1,2775 @@
+{
+  "users": [
+    {
+      "id": "ed8ed4fc7505fb3a",
+      "username": "Chanduchanduchalla7@gmail.com",
+      "passwordHash": "054a44a210cee0e697b54d6eebc82ffd:3bc1e9fcf61a8f7a1dca7c321e663561cd7c933e362688b44953974afd5316c9dda93cc578e785eca5a8a5c57bb6951a5e8b8b28859fcc8d1e91dff4ce56d0e0",
+      "createdAt": "2026-06-15T15:15:13.162Z"
+    }
+  ],
+  "sessions": [
+    {
+      "token": "ccf592325e434fba9ce46939f781b51cdca61fb61e65862ff6a635470fb66896",
+      "userId": "ed8ed4fc7505fb3a",
+      "expiresAt": 1784128606933
+    },
+    {
+      "token": "86fb4b134eba02053bab907f14e65fff0ce2abd47f6983275ef5a234ee364023",
+      "userId": "ed8ed4fc7505fb3a",
+      "expiresAt": 1784128626990
+    },
+    {
+      "token": "2ea81568c29374e462db060df9eb73f56b194f4712f977e15da7acdd9d71e454",
+      "userId": "ed8ed4fc7505fb3a",
+      "expiresAt": 1784128631045
+    },
+    {
+      "token": "16067ce5419b587ab0477ef31cc37392abedd8cadf2321e1aecab8e7fa0d4fec",
+      "userId": "ed8ed4fc7505fb3a",
+      "expiresAt": 1784128642740
+    },
+    {
+      "token": "3947a7b07ff7daba05436c6d56882ac4c4bc2f1ac25c412d5e3715ac8548a63f",
+      "userId": "ed8ed4fc7505fb3a",
+      "expiresAt": 1784128777858
+    }
+  ],
+  "plans": {
+    "ed8ed4fc7505fb3a": {
+      "generatedPlan": [
+        {
+          "day": 1,
+          "focusTopic": "Core React",
+          "concepts": "Study 4 custom interview questions on Core React. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 1,
+              "question": "What is React?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 2,
+              "question": "What is the history behind React evolution?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 3,
+              "question": "What are the major features of React?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 4,
+              "question": "What is JSX?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "focusTopic": "Core React",
+          "concepts": "Study 4 custom interview questions on Core React. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 5,
+              "question": "What is the difference between an Element and a Component?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 6,
+              "question": "How to create components in React?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 7,
+              "question": "When to use a Class Component over a Function Component?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 8,
+              "question": "What are Pure Components?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "focusTopic": "Core React",
+          "concepts": "Study 4 custom interview questions on Core React. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 9,
+              "question": "What is state in React?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 10,
+              "question": "What are props in React?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 11,
+              "question": "What is the difference between state and props?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 12,
+              "question": "What is the difference between HTML and React event handling?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "focusTopic": "Core React",
+          "concepts": "Study 4 custom interview questions on Core React. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 13,
+              "question": "What are synthetic events in React?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 14,
+              "question": "What are inline conditional expressions?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 15,
+              "question": "What is \"key\" prop and what is the benefit of using it in arrays of elements?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 16,
+              "question": "What is Virtual DOM?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "focusTopic": "Core React",
+          "concepts": "Study 4 custom interview questions on Core React. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 17,
+              "question": "How Virtual DOM works?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 18,
+              "question": "What is the difference between Shadow DOM and Virtual DOM?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 19,
+              "question": "What is React Fiber?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 20,
+              "question": "What is the main goal of React Fiber?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "focusTopic": "Core React",
+          "concepts": "Study 4 custom interview questions on Core React. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 21,
+              "question": "What are controlled components?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 22,
+              "question": "What are uncontrolled components?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 23,
+              "question": "What is the difference between createElement and cloneElement?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 24,
+              "question": "What is Lifting State Up in React?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "focusTopic": "Core React",
+          "concepts": "Study 4 custom interview questions on Core React. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 25,
+              "question": "What are Higher-Order Components?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 26,
+              "question": "What is children prop?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 27,
+              "question": "How to write comments in React?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 28,
+              "question": "What is reconciliation?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "day": 8,
+          "focusTopic": "Core React",
+          "concepts": "Study 4 custom interview questions on Core React. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 29,
+              "question": "Does the lazy function support named exports?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 30,
+              "question": "Why React uses className over class attribute?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 31,
+              "question": "What are fragments?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 32,
+              "question": "Why fragments are better than container divs?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 9,
+          "focusTopic": "Core React",
+          "concepts": "Study 4 custom interview questions on Core React. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 33,
+              "question": "What are portals in React?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 34,
+              "question": "What are stateless components?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 35,
+              "question": "What are stateful components?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 36,
+              "question": "How to apply validation on props in React?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "day": 10,
+          "focusTopic": "Core React",
+          "concepts": "Study 4 custom interview questions on Core React. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 37,
+              "question": "What are the advantages of React?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 38,
+              "question": "What are the limitations of React?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 39,
+              "question": "What are the recommended ways for static type checking?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 40,
+              "question": "What is the use of react-dom package?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "day": 11,
+          "focusTopic": "Core React",
+          "concepts": "Study 4 custom interview questions on Core React. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 41,
+              "question": "What is ReactDOMServer?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 42,
+              "question": "How to use innerHTML in React?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 43,
+              "question": "How to use styles in React?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 44,
+              "question": "How events are different in React?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 12,
+          "focusTopic": "Core React",
+          "concepts": "Study 4 custom interview questions on Core React. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 45,
+              "question": "What is the impact of indexes as keys?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 46,
+              "question": "How do you conditionally render components?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 47,
+              "question": "Why we need to be careful when spreading props on DOM elements?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 48,
+              "question": "How do you memoize a component?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 13,
+          "focusTopic": "Core React",
+          "concepts": "Study 4 custom interview questions on Core React. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 49,
+              "question": "How you implement Server Side Rendering or SSR?",
+              "topic": "Core React",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": 50,
+              "question": "How to enable production mode in React?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 51,
+              "question": "Do Hooks replace render props and higher order components?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 52,
+              "question": "What is a switching component?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "day": 14,
+          "focusTopic": "Core React",
+          "concepts": "Study 4 custom interview questions on Core React. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 53,
+              "question": "What are React Mixins?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 54,
+              "question": "What are the Pointer Events supported in React?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 55,
+              "question": "Why should component names start with capital letter?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 56,
+              "question": "Are custom DOM attributes supported in React v16?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 15,
+          "focusTopic": "Core React",
+          "concepts": "Study 4 custom interview questions on Core React. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 57,
+              "question": "How to loop inside JSX?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 58,
+              "question": "How do you access props in attribute quotes?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 59,
+              "question": "What is React proptype array with shape?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 60,
+              "question": "How to conditionally apply class attributes?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 16,
+          "focusTopic": "Core React",
+          "concepts": "Study 4 custom interview questions on Core React. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 61,
+              "question": "What is the difference between React and ReactDOM?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 62,
+              "question": "Why ReactDOM is separated from React?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 63,
+              "question": "How to use React label element?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 64,
+              "question": "How to combine multiple inline style objects?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 17,
+          "focusTopic": "Core React",
+          "concepts": "Study 4 custom interview questions on Core React. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 65,
+              "question": "How to re-render the view when the browser is resized?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 66,
+              "question": "How to pretty print JSON with React?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 67,
+              "question": "Why can't you update props in React?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 68,
+              "question": "How to focus an input element on page load?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 18,
+          "focusTopic": "Core React",
+          "concepts": "Study 4 custom interview questions on Core React. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 69,
+              "question": "How can we find the version of React at runtime in the browser?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 70,
+              "question": "How to add Google Analytics for React Router?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 71,
+              "question": "How do you apply vendor prefixes to inline styles in React?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 72,
+              "question": "How to import and export components using React and ES6?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 19,
+          "focusTopic": "Core React",
+          "concepts": "Study 4 custom interview questions on Core React. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 73,
+              "question": "What are the exceptions on React component naming?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 74,
+              "question": "Is it possible to use async/await in plain React?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 75,
+              "question": "What are the common folder structures for React?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 76,
+              "question": "What are the popular packages for animation?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 20,
+          "focusTopic": "React Router",
+          "concepts": "Study 4 custom interview questions on React Router. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 77,
+              "question": "What is the benefit of styles modules?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 78,
+              "question": "What are the popular React-specific linters?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 79,
+              "question": "What is React Router?",
+              "topic": "React Router",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 80,
+              "question": "How React Router is different from history library?",
+              "topic": "React Router",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 21,
+          "focusTopic": "React Router",
+          "concepts": "Study 4 custom interview questions on React Router. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 81,
+              "question": "What are the <Router> components of React Router v6?",
+              "topic": "React Router",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 82,
+              "question": "What is the purpose of push() and replace() methods of history?",
+              "topic": "React Router",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 83,
+              "question": "How do you programmatically navigate using React Router v4?",
+              "topic": "React Router",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 84,
+              "question": "How to get query parameters in React Router v4?",
+              "topic": "React Router",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 22,
+          "focusTopic": "React Router",
+          "concepts": "Study 4 custom interview questions on React Router. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 85,
+              "question": "Why you get \"Router may have only one child element\" warning?",
+              "topic": "React Router",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 86,
+              "question": "How to pass params to history.push method in React Router v4?",
+              "topic": "React Router",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 87,
+              "question": "How to implement _default_ or _NotFound_ page?",
+              "topic": "React Router",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 88,
+              "question": "How to get history on React Router v4?",
+              "topic": "React Router",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 23,
+          "focusTopic": "Internationalization",
+          "concepts": "Study 4 custom interview questions on Internationalization. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 89,
+              "question": "How to perform automatic redirect after login?",
+              "topic": "React Router",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 90,
+              "question": "What is React Intl?",
+              "topic": "Internationalization",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 91,
+              "question": "What are the main features of React Intl?",
+              "topic": "Internationalization",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 92,
+              "question": "What are the two ways of formatting in React Intl?",
+              "topic": "Internationalization",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 24,
+          "focusTopic": "Internationalization",
+          "concepts": "Study 4 custom interview questions on Internationalization. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 93,
+              "question": "How to use <FormattedMessage> as placeholder using React Intl?",
+              "topic": "Internationalization",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 94,
+              "question": "How to access current locale with React Intl?",
+              "topic": "Internationalization",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 95,
+              "question": "How to format date using React Intl?",
+              "topic": "Internationalization",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 96,
+              "question": "What is Shallow Renderer in React testing?",
+              "topic": "React Testing",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "day": 25,
+          "focusTopic": "React Testing",
+          "concepts": "Study 4 custom interview questions on React Testing. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 97,
+              "question": "What is TestRenderer package in React?",
+              "topic": "React Testing",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 98,
+              "question": "What is the purpose of ReactTestUtils package?",
+              "topic": "React Testing",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 99,
+              "question": "What is Jest?",
+              "topic": "React Testing",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 100,
+              "question": "What are the advantages of Jest over Jasmine?",
+              "topic": "React Testing",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 26,
+          "focusTopic": "React Redux",
+          "concepts": "Study 4 custom interview questions on React Redux. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 101,
+              "question": "Give a simple example of Jest test case",
+              "topic": "React Testing",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 102,
+              "question": "What is flux?",
+              "topic": "React Redux",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 103,
+              "question": "What is Redux?",
+              "topic": "React Redux",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 104,
+              "question": "What are the core principles of Redux?",
+              "topic": "React Redux",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 27,
+          "focusTopic": "React Redux",
+          "concepts": "Study 4 custom interview questions on React Redux. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 105,
+              "question": "What are the downsides of Redux compared to Flux?",
+              "topic": "React Redux",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 106,
+              "question": "What is the difference between mapStateToProps() and mapDispatchToProps()?",
+              "topic": "React Redux",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 107,
+              "question": "Can I dispatch an action in reducer?",
+              "topic": "React Redux",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 108,
+              "question": "How to access Redux store outside a component?",
+              "topic": "React Redux",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 28,
+          "focusTopic": "React Redux",
+          "concepts": "Study 4 custom interview questions on React Redux. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 109,
+              "question": "What are the drawbacks of MVW pattern?",
+              "topic": "React Redux",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 110,
+              "question": "Are there any similarities between Redux and RxJS?",
+              "topic": "React Redux",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 111,
+              "question": "How to reset state in Redux?",
+              "topic": "React Redux",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 112,
+              "question": "What is the difference between React context and React Redux?",
+              "topic": "React Redux",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "day": 29,
+          "focusTopic": "React Redux",
+          "concepts": "Study 4 custom interview questions on React Redux. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 113,
+              "question": "Why are Redux state functions called reducers?",
+              "topic": "React Redux",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 114,
+              "question": "How to make AJAX request in Redux?",
+              "topic": "React Redux",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 115,
+              "question": "Should I keep all component's state in Redux store?",
+              "topic": "React Redux",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 116,
+              "question": "What is the proper way to access Redux store?",
+              "topic": "React Redux",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "day": 30,
+          "focusTopic": "React Redux",
+          "concepts": "Study 4 custom interview questions on React Redux. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 117,
+              "question": "What is the difference between component and container in React Redux?",
+              "topic": "React Redux",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 118,
+              "question": "What is the purpose of the constants in Redux?",
+              "topic": "React Redux",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 119,
+              "question": "What are the different ways to write mapDispatchToProps()?",
+              "topic": "React Redux",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 120,
+              "question": "What is the use of the ownProps parameter in mapStateToProps() and mapDispatchToProps()?",
+              "topic": "React Redux",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "day": 31,
+          "focusTopic": "React Redux",
+          "concepts": "Study 4 custom interview questions on React Redux. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 121,
+              "question": "How to structure Redux top level directories?",
+              "topic": "React Redux",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 122,
+              "question": "What is redux-saga?",
+              "topic": "React Redux",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 123,
+              "question": "What is the mental model of redux-saga?",
+              "topic": "React Redux",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 124,
+              "question": "What are the differences between call() and put() in redux-saga?",
+              "topic": "React Redux",
+              "difficulty": "Advanced"
+            }
+          ]
+        },
+        {
+          "day": 32,
+          "focusTopic": "React Redux",
+          "concepts": "Study 4 custom interview questions on React Redux. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 125,
+              "question": "What is Redux Thunk?",
+              "topic": "React Redux",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 126,
+              "question": "What are the differences between redux-saga and redux-thunk?",
+              "topic": "React Redux",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": 127,
+              "question": "What is Redux DevTools?",
+              "topic": "React Redux",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 128,
+              "question": "What are the features of Redux DevTools?",
+              "topic": "React Redux",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 33,
+          "focusTopic": "React Redux",
+          "concepts": "Study 4 custom interview questions on React Redux. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 129,
+              "question": "What are Redux selectors and why use them?",
+              "topic": "React Redux",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 130,
+              "question": "What is Redux Form?",
+              "topic": "React Redux",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 131,
+              "question": "What are the main features of Redux Form?",
+              "topic": "React Redux",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 132,
+              "question": "How to add multiple middlewares to Redux?",
+              "topic": "React Redux",
+              "difficulty": "Advanced"
+            }
+          ]
+        },
+        {
+          "day": 34,
+          "focusTopic": "React Redux",
+          "concepts": "Study 4 custom interview questions on React Redux. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 133,
+              "question": "How to set initial state in Redux?",
+              "topic": "React Redux",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 134,
+              "question": "How Relay is different from Redux?",
+              "topic": "React Redux",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 135,
+              "question": "What is an action in Redux?",
+              "topic": "React Redux",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 136,
+              "question": "What is the difference between React Native and React?",
+              "topic": "React Native",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "day": 35,
+          "focusTopic": "React Native",
+          "concepts": "Study 4 custom interview questions on React Native. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 137,
+              "question": "How to test React Native apps?",
+              "topic": "React Native",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 138,
+              "question": "How to do logging in React Native?",
+              "topic": "React Native",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 139,
+              "question": "How to debug your React Native?",
+              "topic": "React Native",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 140,
+              "question": "What is reselect and how it works?",
+              "topic": "Libraries & Integration",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "day": 36,
+          "focusTopic": "Libraries & Integration",
+          "concepts": "Study 4 custom interview questions on Libraries & Integration. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 141,
+              "question": "What is Flow?",
+              "topic": "Libraries & Integration",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 142,
+              "question": "What is the difference between Flow and PropTypes?",
+              "topic": "Libraries & Integration",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 143,
+              "question": "How to use Font Awesome icons in React?",
+              "topic": "Libraries & Integration",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 144,
+              "question": "What is React Dev Tools?",
+              "topic": "Libraries & Integration",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "day": 37,
+          "focusTopic": "Libraries & Integration",
+          "concepts": "Study 4 custom interview questions on Libraries & Integration. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 145,
+              "question": "Why is DevTools not loading in Chrome for local files?",
+              "topic": "Libraries & Integration",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 146,
+              "question": "How to use Polymer in React?",
+              "topic": "Libraries & Integration",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 147,
+              "question": "What are the advantages of React over Vue.js?",
+              "topic": "Libraries & Integration",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 148,
+              "question": "What is the difference between React and Angular?",
+              "topic": "Libraries & Integration",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "day": 38,
+          "focusTopic": "Libraries & Integration",
+          "concepts": "Study 4 custom interview questions on Libraries & Integration. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 149,
+              "question": "Why React tab is not showing up in DevTools?",
+              "topic": "Libraries & Integration",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 150,
+              "question": "What are Styled Components?",
+              "topic": "Libraries & Integration",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 151,
+              "question": "Give an example of Styled Components?",
+              "topic": "Libraries & Integration",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 152,
+              "question": "What is Relay?",
+              "topic": "Libraries & Integration",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "day": 39,
+          "focusTopic": "Miscellaneous",
+          "concepts": "Study 4 custom interview questions on Miscellaneous. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 153,
+              "question": "What are the main features of Reselect library?",
+              "topic": "Miscellaneous",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": 154,
+              "question": "Give an example of Reselect usage?",
+              "topic": "Miscellaneous",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": 155,
+              "question": "Can Redux only be used with React?",
+              "topic": "Miscellaneous",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 156,
+              "question": "Do you need to have a particular build tool to use Redux?",
+              "topic": "Miscellaneous",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 40,
+          "focusTopic": "Miscellaneous",
+          "concepts": "Study 4 custom interview questions on Miscellaneous. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 157,
+              "question": "How Redux Form initialValues get updated from state?",
+              "topic": "Miscellaneous",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 158,
+              "question": "How React PropTypes allow different types for one prop?",
+              "topic": "Miscellaneous",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 159,
+              "question": "Can I import an SVG file as react component?",
+              "topic": "Miscellaneous",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 160,
+              "question": "What is render hijacking in react?",
+              "topic": "Miscellaneous",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "day": 41,
+          "focusTopic": "Miscellaneous",
+          "concepts": "Study 4 custom interview questions on Miscellaneous. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 161,
+              "question": "How to pass numbers to React component?",
+              "topic": "Miscellaneous",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 162,
+              "question": "Do I need to keep all my state into Redux? Should I ever use react internal state?",
+              "topic": "Miscellaneous",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 163,
+              "question": "What is the purpose of registerServiceWorker in React?",
+              "topic": "Miscellaneous",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 164,
+              "question": "What is React memo function?",
+              "topic": "Miscellaneous",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "day": 42,
+          "focusTopic": "Miscellaneous",
+          "concepts": "Study 4 custom interview questions on Miscellaneous. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 165,
+              "question": "What is React lazy function?",
+              "topic": "Miscellaneous",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 166,
+              "question": "How to prevent unnecessary updates using setState?",
+              "topic": "Miscellaneous",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 167,
+              "question": "How do you render Array, Strings and Numbers in React 16 Version?",
+              "topic": "Miscellaneous",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 168,
+              "question": "What are hooks?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 43,
+          "focusTopic": "React Hooks",
+          "concepts": "Study 4 custom interview questions on React Hooks. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 169,
+              "question": "What rules need to be followed for hooks?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 170,
+              "question": "How to ensure hooks followed the rules in your project?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 171,
+              "question": "What are the differences between Flux and Redux?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 172,
+              "question": "What are the benefits of React Router V4?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 44,
+          "focusTopic": "React Hooks",
+          "concepts": "Study 4 custom interview questions on React Hooks. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 173,
+              "question": "Can you describe about componentDidCatch lifecycle method signature?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 174,
+              "question": "In which scenarios do error boundaries not catch errors?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 175,
+              "question": "What is the behavior of uncaught errors in react 16?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 176,
+              "question": "What is the proper placement for error boundaries?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "day": 45,
+          "focusTopic": "React Hooks",
+          "concepts": "Study 4 custom interview questions on React Hooks. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 177,
+              "question": "What is the benefit of component stack trace from error boundary?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 178,
+              "question": "What are default props?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 179,
+              "question": "What is the purpose of displayName class property?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 180,
+              "question": "What is the browser support for react applications?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "day": 46,
+          "focusTopic": "React Hooks",
+          "concepts": "Study 4 custom interview questions on React Hooks. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 181,
+              "question": "What is code-splitting?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 182,
+              "question": "What are Keyed Fragments?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 183,
+              "question": "Does React support all HTML attributes?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 184,
+              "question": "When component props defaults to true?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "day": 47,
+          "focusTopic": "React Hooks",
+          "concepts": "Study 4 custom interview questions on React Hooks. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 185,
+              "question": "What is NextJS and major features of it?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 186,
+              "question": "How do you pass an event handler to a component?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 187,
+              "question": "How to prevent a function from being called multiple times?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 188,
+              "question": "How JSX prevents Injection Attacks?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 48,
+          "focusTopic": "React Hooks",
+          "concepts": "Study 4 custom interview questions on React Hooks. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 189,
+              "question": "How do you update rendered elements?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 190,
+              "question": "How do you say that props are readonly?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 191,
+              "question": "What are the conditions to safely use the index as a key?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 192,
+              "question": "Should keys be globally unique?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 49,
+          "focusTopic": "React Hooks",
+          "concepts": "Study 4 custom interview questions on React Hooks. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 193,
+              "question": "What is the popular choice for form handling?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 194,
+              "question": "What are the advantages of formik over redux form library?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 195,
+              "question": "Why are you not required to use inheritance?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 196,
+              "question": "Can I use web components in react application?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 50,
+          "focusTopic": "React Hooks",
+          "concepts": "Study 4 custom interview questions on React Hooks. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 197,
+              "question": "What is dynamic import?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 198,
+              "question": "What are loadable components?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 199,
+              "question": "What is suspense component?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 200,
+              "question": "What is route based code splitting?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "day": 51,
+          "focusTopic": "React Hooks",
+          "concepts": "Study 4 custom interview questions on React Hooks. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 201,
+              "question": "What is the purpose of default value in context?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 202,
+              "question": "What is diffing algorithm?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 203,
+              "question": "What are the rules covered by diffing algorithm?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 204,
+              "question": "When do you need to use refs?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 52,
+          "focusTopic": "React Hooks",
+          "concepts": "Study 4 custom interview questions on React Hooks. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 205,
+              "question": "Must prop be named as render for render props?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 206,
+              "question": "What are the problems of using render props with pure components?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 207,
+              "question": "What is windowing technique?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 208,
+              "question": "How do you print falsy values in JSX?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 53,
+          "focusTopic": "React Hooks",
+          "concepts": "Study 4 custom interview questions on React Hooks. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 209,
+              "question": "What is the typical use case of portals?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 210,
+              "question": "How do you set default value for uncontrolled component?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 211,
+              "question": "What is your favorite React stack?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 212,
+              "question": "What is the difference between Real DOM and Virtual DOM?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "day": 54,
+          "focusTopic": "React Hooks",
+          "concepts": "Study 4 custom interview questions on React Hooks. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 213,
+              "question": "How to add Bootstrap to a react application?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 214,
+              "question": "Can you list down top websites or applications using react as front end framework?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 215,
+              "question": "Is it recommended to use CSS In JS technique in React?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 216,
+              "question": "Do I need to rewrite all my class components with hooks?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 55,
+          "focusTopic": "React Hooks",
+          "concepts": "Study 4 custom interview questions on React Hooks. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 217,
+              "question": "What is useEffect hook? How to fetch data with React Hooks?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 218,
+              "question": "Is Hooks cover all use cases for classes?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 219,
+              "question": "What is the stable release for hooks support?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 220,
+              "question": "Why do we use array destructuring (square brackets notation) in useState?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "day": 56,
+          "focusTopic": "Miscellaneous",
+          "concepts": "Study 4 custom interview questions on Miscellaneous. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 221,
+              "question": "What are the sources used for introducing hooks?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 222,
+              "question": "How do you access imperative API of web components?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 223,
+              "question": "What is formik?",
+              "topic": "Miscellaneous",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 224,
+              "question": "What are typical middleware choices for handling asynchronous calls in Redux?",
+              "topic": "Miscellaneous",
+              "difficulty": "Advanced"
+            }
+          ]
+        },
+        {
+          "day": 57,
+          "focusTopic": "Miscellaneous",
+          "concepts": "Study 4 custom interview questions on Miscellaneous. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 225,
+              "question": "Do browsers understand JSX code?",
+              "topic": "Miscellaneous",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 226,
+              "question": "Describe about data flow in react?",
+              "topic": "Miscellaneous",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 227,
+              "question": "What is MobX?",
+              "topic": "Miscellaneous",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 228,
+              "question": "What are the differences between Redux and MobX?",
+              "topic": "Miscellaneous",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 58,
+          "focusTopic": "Miscellaneous",
+          "concepts": "Study 4 custom interview questions on Miscellaneous. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 229,
+              "question": "Should I learn ES6 before learning ReactJS?",
+              "topic": "Miscellaneous",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 230,
+              "question": "What is Concurrent Rendering?",
+              "topic": "Miscellaneous",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 231,
+              "question": "What is the difference between async mode and concurrent mode?",
+              "topic": "Miscellaneous",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 232,
+              "question": "Can I use javascript urls in react16.9?",
+              "topic": "Miscellaneous",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 59,
+          "focusTopic": "Miscellaneous",
+          "concepts": "Study 4 custom interview questions on Miscellaneous. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 233,
+              "question": "What is the purpose of eslint plugin for hooks?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 234,
+              "question": "What is the difference between Imperative and Declarative in React?",
+              "topic": "Miscellaneous",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 235,
+              "question": "What are the benefits of using TypeScript with ReactJS?",
+              "topic": "Miscellaneous",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 236,
+              "question": "How do you make sure that user remains authenticated on page refresh while using Context API State Management?",
+              "topic": "Miscellaneous",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "day": 60,
+          "focusTopic": "Miscellaneous",
+          "concepts": "Study 4 custom interview questions on Miscellaneous. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 237,
+              "question": "What are the benefits of new JSX transform?",
+              "topic": "Miscellaneous",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 238,
+              "question": "How is the new JSX transform different from old transform??",
+              "topic": "Miscellaneous",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 239,
+              "question": "What are React Server components?",
+              "topic": "Miscellaneous",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 240,
+              "question": "What is prop drilling?",
+              "topic": "Miscellaneous",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "day": 61,
+          "focusTopic": "Miscellaneous",
+          "concepts": "Study 4 custom interview questions on Miscellaneous. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 241,
+              "question": "What is the difference between useState and useRef hook?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 242,
+              "question": "What is a wrapper component?",
+              "topic": "Miscellaneous",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 243,
+              "question": "What are the differences between useEffect and useLayoutEffect hooks?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 244,
+              "question": "What are the differences between Functional and Class Components?",
+              "topic": "Miscellaneous",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 62,
+          "focusTopic": "Miscellaneous",
+          "concepts": "Study 4 custom interview questions on Miscellaneous. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 245,
+              "question": "What is strict mode in React?",
+              "topic": "Miscellaneous",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 246,
+              "question": "What is the benefit of strict mode?",
+              "topic": "Miscellaneous",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 247,
+              "question": "Why does strict mode render twice in React?",
+              "topic": "Miscellaneous",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 248,
+              "question": "What are the rules of JSX?",
+              "topic": "Miscellaneous",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 63,
+          "focusTopic": "Miscellaneous",
+          "concepts": "Study 4 custom interview questions on Miscellaneous. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 249,
+              "question": "What is the reason behind multiple JSX tags to be wrapped?",
+              "topic": "Miscellaneous",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 250,
+              "question": "How do you prevent mutating array variables?",
+              "topic": "Miscellaneous",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 251,
+              "question": "What are capture phase events?",
+              "topic": "Miscellaneous",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 252,
+              "question": "How does React updates screen in an application?",
+              "topic": "Miscellaneous",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 64,
+          "focusTopic": "Miscellaneous",
+          "concepts": "Study 4 custom interview questions on Miscellaneous. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 253,
+              "question": "How does React batch multiple state updates?",
+              "topic": "Miscellaneous",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 254,
+              "question": "Is it possible to prevent automatic batching?",
+              "topic": "Miscellaneous",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 255,
+              "question": "What is React hydration?",
+              "topic": "Miscellaneous",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 256,
+              "question": "How do you update objects inside state?",
+              "topic": "Miscellaneous",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "day": 65,
+          "focusTopic": "Miscellaneous",
+          "concepts": "Study 4 custom interview questions on Miscellaneous. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 257,
+              "question": "How do you update nested objects inside state?",
+              "topic": "Miscellaneous",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 258,
+              "question": "How do you update arrays inside state?",
+              "topic": "Miscellaneous",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 259,
+              "question": "How do you use immer library for state updates?",
+              "topic": "Miscellaneous",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 260,
+              "question": "What are the benefits of preventing the direct state mutations?",
+              "topic": "Miscellaneous",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "day": 66,
+          "focusTopic": "Miscellaneous",
+          "concepts": "Study 4 custom interview questions on Miscellaneous. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 261,
+              "question": "What are the preferred and non-preferred array operations for updating the state?",
+              "topic": "Miscellaneous",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 262,
+              "question": "What will happen by defining nested function components?",
+              "topic": "Miscellaneous",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 263,
+              "question": "Can I use keys for non-list items?",
+              "topic": "Miscellaneous",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 264,
+              "question": "What are the guidelines to be followed for writing reducers?",
+              "topic": "Miscellaneous",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 67,
+          "focusTopic": "React Hooks",
+          "concepts": "Study 4 custom interview questions on React Hooks. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 265,
+              "question": "How does ReactJS work behind the scenes?",
+              "topic": "Miscellaneous",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 266,
+              "question": "How is useReducer Different from useState?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 267,
+              "question": "What is useContext? What are the steps to follow for useContext?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 268,
+              "question": "What are the use cases of useContext hook?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 68,
+          "focusTopic": "React Hooks",
+          "concepts": "Study 4 custom interview questions on React Hooks. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 269,
+              "question": "When to use client and server components?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 270,
+              "question": "What are the differences between page router and app router in nextjs?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 271,
+              "question": "Can you describe the useMemo() Hook?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 272,
+              "question": "Can Hooks be used in class components?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 69,
+          "focusTopic": "React Hooks",
+          "concepts": "Study 4 custom interview questions on React Hooks. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 273,
+              "question": "What is an updater function? Should an updater function be used in all cases?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 274,
+              "question": "Can useState take a function as an initial value?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 275,
+              "question": "What types of values can useState hold?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 276,
+              "question": "What happens if you call useState conditionally?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "day": 70,
+          "focusTopic": "React Hooks",
+          "concepts": "Study 4 custom interview questions on React Hooks. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 277,
+              "question": "Is useState Synchronous or Asynchronous?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 278,
+              "question": "Can you explain how useState works internally?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 279,
+              "question": "What is useReducer? Why do you use useReducer?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 280,
+              "question": "How does useReducer works? Explain with an example",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 71,
+          "focusTopic": "React Hooks",
+          "concepts": "Study 4 custom interview questions on React Hooks. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 281,
+              "question": "Can you combine **useReducer** with **useContext**?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 282,
+              "question": "Can you dispatch multiple actions in a row with useReducer?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 283,
+              "question": "Is dispatch from useReducer asynchronous and does it update state immediately?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 284,
+              "question": "How does useContext works? Explain with an example",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 72,
+          "focusTopic": "React Hooks",
+          "concepts": "Study 4 custom interview questions on React Hooks. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 285,
+              "question": "Can You Use Multiple Contexts in One Component?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 286,
+              "question": "What's a common pitfall when using useContext with objects?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 287,
+              "question": "What would the context value be for no matching provider?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 288,
+              "question": "How do reactive dependencies in the useEffect dependency array affect its execution behavior?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 73,
+          "focusTopic": "React Hooks",
+          "concepts": "Study 4 custom interview questions on React Hooks. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 289,
+              "question": "When and how often does React invoke the setup and cleanup functions inside a useEffect hook?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 290,
+              "question": "What happens if you return a Promise from useEffect??",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 291,
+              "question": "Can you have multiple useEffect hooks in a single component?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 292,
+              "question": "How to prevent infinite loops with useEffect?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 74,
+          "focusTopic": "React Hooks",
+          "concepts": "Study 4 custom interview questions on React Hooks. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 293,
+              "question": "What are the usecases of useLayoutEffect?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 294,
+              "question": "How does useLayoutEffect work during server-side rendering (SSR)?",
+              "topic": "React Hooks",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": 295,
+              "question": "What happens if you use useLayoutEffect for non-layout logic?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 296,
+              "question": "How does useLayoutEffect cause layout thrashing?",
+              "topic": "React Hooks",
+              "difficulty": "Advanced"
+            }
+          ]
+        },
+        {
+          "day": 75,
+          "focusTopic": "React Hooks",
+          "concepts": "Study 4 custom interview questions on React Hooks. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 297,
+              "question": "How Do You Use useRef to Access a DOM Element in React? Give an example.",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 298,
+              "question": "Can you use useRef to persist values across renders??",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 299,
+              "question": "Can useRef be used to store previous values?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 300,
+              "question": "Is it possible to access a ref in the render method?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 76,
+          "focusTopic": "React Hooks",
+          "concepts": "Study 4 custom interview questions on React Hooks. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 301,
+              "question": "What are the common usecases of useRef hook?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 302,
+              "question": "What is useImperativeHandle Hook? Give an example.",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 303,
+              "question": "When should you use useImperativeHandle?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 304,
+              "question": "Is that possible to use useImperativeHandle without forwardRef?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 77,
+          "focusTopic": "React Hooks",
+          "concepts": "Study 4 custom interview questions on React Hooks. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 305,
+              "question": "How is useMemo different from useCallback?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 306,
+              "question": "Does useMemo prevent re-rendering of child components?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 307,
+              "question": "What is useCallback and why is it used?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 308,
+              "question": "What are Custom React Hooks, and How Can You Develop One?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            }
+          ]
+        },
+        {
+          "day": 78,
+          "focusTopic": "React Hooks",
+          "concepts": "Study 4 custom interview questions on React Hooks. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 309,
+              "question": "How does React Fiber works? Explain in detail.",
+              "topic": "React Hooks",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": 310,
+              "question": "What is the useId hook and when should you use it?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 311,
+              "question": "What is the useDeferredValue hook?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 312,
+              "question": "What is the useTransition hook and how does it differ from useDeferredValue?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "day": 79,
+          "focusTopic": "React Hooks",
+          "concepts": "Study 4 custom interview questions on React Hooks. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 313,
+              "question": "What is the useSyncExternalStore hook?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 314,
+              "question": "What is the useInsertionEffect hook?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 315,
+              "question": "How do you share state logic between components using custom hooks?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 316,
+              "question": "What is the useDebugValue hook?",
+              "topic": "React Hooks",
+              "difficulty": "Beginner"
+            }
+          ]
+        },
+        {
+          "day": 80,
+          "focusTopic": "React Hooks",
+          "concepts": "Study 4 custom interview questions on React Hooks. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 317,
+              "question": "How do you handle cleanup in useEffect?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 318,
+              "question": "What are the differences between useEffect and useEvent (experimental)?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 319,
+              "question": "What are the best practices for using React Hooks?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 320,
+              "question": "Design and implement a high-performance virtualized list from scratch in React to render 100,000 items without layout thrashing.",
+              "topic": "Core React",
+              "difficulty": "Advanced"
+            }
+          ]
+        },
+        {
+          "day": 81,
+          "focusTopic": "React Redux",
+          "concepts": "Study 4 custom interview questions on React Redux. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 321,
+              "question": "Design an enterprise-grade role-based authentication and navigation guard system in React Router v6.",
+              "topic": "React Router",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": 322,
+              "question": "Implement a multi-tenant locale detection and dynamic lazy-loading translation bundler using React Intl.",
+              "topic": "Internationalization",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": 323,
+              "question": "Design an integration testing architecture for a complex multi-step user onboarding flow using React Testing Library and MSW.",
+              "topic": "React Testing",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": 324,
+              "question": "Design an offline-first caching and sync queue system using Redux Toolkit Middlewares and RTK Query.",
+              "topic": "React Redux",
+              "difficulty": "Advanced"
+            }
+          ]
+        },
+        {
+          "day": 82,
+          "focusTopic": "Miscellaneous",
+          "concepts": "Study 4 custom interview questions on Miscellaneous. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 325,
+              "question": "Implement a high-performance native-thread virtualized list in React Native handling image caching and JS-bridge overhead limits.",
+              "topic": "React Native",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": 326,
+              "question": "Design a scalable dynamic CSS-in-JS design system using Styled Components with theme toggling and layout recalculation optimization.",
+              "topic": "Libraries & Integration",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": 327,
+              "question": "Design and implement a custom hook useLocalStorageState that handles SSR synchronization, memory leaks, and multiple tab updates.",
+              "topic": "React Hooks",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": 328,
+              "question": "Design an optimized server rendering pipeline in Next.js App Router using dynamic streaming, layouts, and Suspense limits.",
+              "topic": "Miscellaneous",
+              "difficulty": "Advanced"
+            }
+          ]
+        },
+        {
+          "day": 83,
+          "focusTopic": "React Hooks",
+          "concepts": "Study 4 custom interview questions on React Hooks. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 329,
+              "question": "What are Server Actions in React 19?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 330,
+              "question": "How do useActionState and useFormStatus simplify form submissions in React 19?",
+              "topic": "React Hooks",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 331,
+              "question": "How does the useOptimistic hook work in React 19?",
+              "topic": "React Hooks",
+              "difficulty": "Advanced"
+            },
+            {
+              "id": 332,
+              "question": "What is the React Compiler (React Forget) and how does it affect useMemo and useCallback?",
+              "topic": "Core React",
+              "difficulty": "Advanced"
+            }
+          ]
+        },
+        {
+          "day": 84,
+          "focusTopic": "Core React",
+          "concepts": "Study 3 custom interview questions on Core React. Dive deep into implementation mechanics and typical project applications.",
+          "questions": [
+            {
+              "id": 333,
+              "question": "What are the document metadata and asset loading improvements in React 19?",
+              "topic": "Core React",
+              "difficulty": "Intermediate"
+            },
+            {
+              "id": 334,
+              "question": "How does ref-as-a-prop change component design in React 19 (deprecating forwardRef)?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            },
+            {
+              "id": 335,
+              "question": "How does context usage change with <Context> instead of <Context.Provider> in React 19?",
+              "topic": "Core React",
+              "difficulty": "Beginner"
+            }
+          ]
+        }
+      ],
+      "completedPlanQuestionIds": [],
+      "masteredIds": [
+        3,
+        1
+      ],
+      "reviewIds": [],
+      "bookmarkIds": [
+        1
+      ],
+      "seenIds": [
+        1,
+        2,
+        70,
+        71,
+        72,
+        69,
+        68,
+        67,
+        66,
+        65,
+        3,
+        4,
+        335,
+        1001,
+        1003,
+        1005,
+        1006,
+        1007,
+        1009,
+        1025,
+        1029,
+        1030,
+        1037,
+        1070,
+        1072,
+        1073,
+        1074,
+        1075,
+        1076,
+        1079,
+        1080,
+        1084,
+        1089,
+        1090,
+        1093,
+        1095,
+        1096,
+        1097,
+        1098,
+        1099,
+        1100,
+        1102,
+        1104,
+        1105,
+        1106
+      ],
+      "dailyStats": {
+        "date": "2026-06-16",
+        "streak": 2,
+        "viewedIds": [
+          1,
+          2,
+          70,
+          71,
+          72,
+          69,
+          68,
+          67,
+          66,
+          65,
+          3,
+          4,
+          335,
+          1001,
+          1003,
+          1005,
+          1006,
+          1007,
+          1009,
+          1025,
+          1029,
+          1030,
+          1037,
+          1070,
+          1072,
+          1073,
+          1074,
+          1075,
+          1076,
+          1079,
+          1080,
+          1084,
+          1089,
+          1090,
+          1093,
+          1095,
+          1096,
+          1097,
+          1098,
+          1099,
+          1100,
+          1102,
+          1104,
+          1105,
+          1106
+        ]
+      },
+      "starAnswers": {
+        "1": {
+          "situation": "Sit",
+          "task": "Task",
+          "action": "Act",
+          "result": "Res"
+        }
+      },
+      "theme": "indigo",
+      "currentQuestionId": 1106,
+      "currentSubject": "JavaScript"
+    }
+  },
+  "notices": [
+    {
+      "id": 1,
+      "title": "Welcome to ReactPrep 19 Fullstack!",
+      "content": "You can now sync your study progress, streaks, and planners across devices securely. Log in with your credentials to start syncing.",
+      "date": "2026-06-15T15:15:13.153Z",
+      "category": "System"
+    },
+    {
+      "id": 2,
+      "title": "React 19 Server Actions Study Guide Released",
+      "content": "Check out the new React 19 questions in the Study tab covering useActionState and useFormStatus.",
+      "date": "2026-06-15T15:15:13.153Z",
+      "category": "Content"
+    }
+  ]
+}
